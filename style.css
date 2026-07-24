@@ -1,0 +1,1079 @@
+html {
+    scroll-behavior: smooth;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#111);
+
+background-size:400% 400%;
+
+animation:bg 10s ease infinite;
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+/* Navigation */
+
+nav{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:25px 8%;
+
+backdrop-filter:blur(10px);
+
+position:fixed;
+
+width:100%;
+
+background:rgba(255,255,255,.05);
+
+z-index:100;
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:bold;
+
+color:#00ffd5;
+
+cursor:pointer;
+
+}
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:40px;
+
+}
+
+nav ul li a{
+
+text-decoration:none;
+
+color:white;
+
+font-size:18px;
+
+transition:.4s;
+
+}
+
+nav ul li a:hover{
+
+color:#00ffd5;
+
+}
+
+/* Hero */
+
+.hero{
+
+display:flex;
+
+justify-content:space-around;
+
+align-items:center;
+
+height:100vh;
+
+padding:120px 8%;
+
+}
+
+.content-1{
+
+animation:fadeInLeft 1.5s;
+
+}
+
+.content-1 h1{
+
+font-size:70px;
+
+color:#00ffd5;
+
+}
+
+.content-1 h2{
+
+font-size:35px;
+
+margin-bottom:20px;
+
+}
+
+.content-1 p{
+
+width:450px;
+
+line-height:1.7;
+
+margin-bottom:25px;
+
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#00ffd5;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.4s;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px cyan;
+}
+/* Floating Image */
+
+.image img{
+
+width:380px;
+
+border-radius:5%;
+
+animation:float 3s ease-in-out infinite;
+
+box-shadow:0 0 40px cyan;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-20px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+@keyframes fadeInLeft{
+
+from{
+
+opacity:0;
+
+transform:translateX(-80px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* Skills */
+
+.skills{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:30px;
+
+padding:100px 8%;
+
+}
+
+.card{
+
+width:180px;
+
+height:180px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:25px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+border-radius:20px;
+
+transition:.4s;
+
+cursor:pointer;
+
+}
+
+.card:hover{
+
+transform:translateY(-15px) scale(1.05);
+
+box-shadow:0 0 30px cyan;
+
+background:#00ffd5;
+
+color:black;
+
+}
+#education{
+    padding:100px 8%;
+    position:relative;
+}
+
+.timeline{
+    position:relative;
+    max-width:1000px;
+    margin:auto;
+}
+
+.timeline::after{
+
+    content:"";
+    position:absolute;
+    width:5px;
+    background:#00ffd5;
+    top:0;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+
+    box-shadow:0 0 20px cyan;
+
+}
+
+.timeline-item{
+
+    width:50%;
+    padding:25px 45px;
+    position:relative;
+
+}
+
+.timeline-item.left{
+
+left:0;
+
+}
+
+.timeline-item.right{
+
+left:50%;
+
+}
+
+.timeline-item::after{
+
+content:"";
+
+position:absolute;
+
+width:22px;
+
+height:22px;
+
+background:#00ffd5;
+
+border-radius:50%;
+
+top:40px;
+
+right:-11px;
+
+box-shadow:0 0 20px cyan;
+
+animation:pulse 2s infinite;
+
+}
+
+.timeline-item.right::after{
+
+left:-11px;
+
+}
+
+.content{
+
+background:rgba(255,255,255,.08);
+
+padding:30px;
+
+border-radius:20px;
+
+backdrop-filter:blur(12px);
+
+transition:.5s;
+
+border:1px solid rgba(255,255,255,.2);
+
+}
+
+.content:hover{
+
+transform:translateY(-10px) scale(1.03);
+
+box-shadow:0 0 35px cyan;
+
+}
+
+.content span{
+
+color:#00ffd5;
+
+font-weight:bold;
+
+font-size:18px;
+
+}
+
+.content h3{
+
+margin:15px 0;
+
+font-size:28px;
+
+}
+
+.content h4{
+
+margin-bottom:15px;
+
+}
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.4);
+
+box-shadow:0 0 40px cyan;
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+.timeline-item{
+
+opacity:0;
+
+transform:translateY(80px);
+
+animation:slideUp 1s forwards;
+
+}
+
+.timeline-item:nth-child(1){
+
+animation-delay:.2s;
+
+}
+
+.timeline-item:nth-child(2){
+
+animation-delay:.6s;
+
+}
+
+.timeline-item:nth-child(3){
+
+animation-delay:1s;
+
+}
+
+@keyframes slideUp{
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+.content::before{
+
+content:"";
+
+position:absolute;
+
+top:-60px;
+
+left:-60px;
+
+width:140px;
+
+height:140px;
+
+background:#00ffd5;
+
+filter:blur(90px);
+
+opacity:.15;
+
+z-index:-1;
+
+}
+.content{
+
+border:2px solid transparent;
+
+background:
+
+linear-gradient(#355364,#355364) padding-box,
+
+linear-gradient(45deg,#00ffd5,#0099ff,#00ffd5) border-box;
+
+animation:borderMove 4s linear infinite;
+
+}
+
+@keyframes borderMove{
+
+0%{
+
+filter:hue-rotate(0deg);
+
+}
+
+100%{
+
+filter:hue-rotate(360deg);
+
+}
+
+}
+
+#skills{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:55px;
+    font-weight:bold;
+    color:#00ffd5;
+    margin-bottom:60px;
+    text-transform:uppercase;
+}
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+
+
+#projects{
+
+padding:100px 10%;
+
+}
+
+.project{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    min-height: 60vh;
+
+    opacity: 0;
+    transform: translateY(100px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+/* Show animation */
+
+.project.active{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Alternate direction */
+
+.project:nth-child(even){
+    transform: translateX(-100px);
+}
+
+.project:nth-child(even).active{
+    transform: translateX(0);
+}
+
+.project:nth-child(odd){
+    transform: translateX(100px);
+}
+
+.project:nth-child(odd).active{
+    transform: translateX(0);
+}
+.project img{
+
+    width: 80%;
+    border-radius:10px;
+    margin-left: 200px ;
+    transform:scale(1);
+    opacity:0;
+    transition:3s ease;
+
+}
+
+.project.active img{
+
+    transform:scale(1);
+
+    opacity:1;
+
+}
+.project h3{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:.8s;
+
+    transition-delay:.3s;
+
+}
+
+.project.active h3{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+.project p{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:.8s;
+
+    transition-delay:.6s;
+
+}
+
+.project.active p{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+.tags span{
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:.5s;
+
+}
+
+.project.active .tags span{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.project.active .tags span:nth-child(1){transition-delay:.8s;}
+.project.active .tags span:nth-child(2){transition-delay:1s;}
+.project.active .tags span:nth-child(3){transition-delay:1.2s;}
+.project.active .tags span:nth-child(4){transition-delay:1.4s;}
+
+
+
+/* Internships  */
+/* ============================================================
+   Everything below is scoped under .pf-wrap on purpose.
+   No bare tag selectors (body, section, *, svg, h2...) are used,
+   so this file cannot leak into your Projects/Education/Skills
+   sections no matter where you paste it in your stylesheet.
+   ============================================================ */
+
+.pf-wrap{
+  --pf-bg-1: #1f3238;
+  --pf-bg-2: #2c464f;
+  --pf-card: rgba(255,255,255,0.06);
+  --pf-card-border: rgba(255,255,255,0.08);
+  --pf-card-hover: rgba(255,255,255,0.10);
+  --pf-accent: #2dd9c4;
+  --pf-accent-glow: rgba(45, 217, 196, 0.35);
+  --pf-text: #eef4f4;
+  --pf-text-dim: #b7c6c8;
+
+  box-sizing: border-box;
+  width: 100%;
+  color: var(--pf-text);
+  padding: 80px 6vw 140px;
+}
+
+.pf-wrap *{ box-sizing: border-box; }
+
+.pf-title{
+  color: var(--pf-accent);
+  font-size: clamp(2.4rem, 3.2vw, 3.6rem);
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0 0 60px;
+}
+
+.pf-section{
+  margin-bottom: 160px;
+  width: 100%;
+  max-width: 1800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pf-section:last-child{ margin-bottom: 0; }
+
+/* ===================== INTERNSHIPS ===================== */
+.pf-timeline{
+  position: relative;
+  padding-top: 14px;
+}
+
+.pf-timeline-track{
+  position: relative;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: rgba(255,255,255,0.08);
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.pf-timeline-track::after{
+  content:'';
+  position:absolute;
+  top:0; left:0; height:100%;
+  width: 100%;
+  background: var(--pf-accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: pf-drawLine 1.4s ease forwards;
+  animation-delay: .2s;
+}
+
+@keyframes pf-drawLine{
+  to{ transform: scaleX(1); }
+}
+
+.pf-internship-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 44px;
+  position: relative;
+}
+
+.pf-internship-card{
+  background: var(--pf-card);
+  border: 1px solid var(--pf-card-border);
+  border-radius: 20px;
+  padding: 42px 38px;
+  min-height: 220px;
+  position: relative;
+  /* Visible by default. JS only ADDS motion on top of this baseline,
+     so if the script fails to load, content still shows fine. */
+  opacity: 1;
+  transform: none;
+  transition: transform .45s ease, box-shadow .45s ease, background .3s ease, border-color .3s ease;
+}
+
+.pf-internship-card.pf-pre-reveal{
+  opacity: 0;
+  transform: translateY(32px);
+}
+
+.pf-internship-card.pf-visible{
+  animation: pf-riseIn .6s ease forwards;
+}
+
+@keyframes pf-riseIn{
+  to{ opacity:1; transform: translateY(0); }
+}
+
+.pf-internship-card:hover{
+  background: var(--pf-card-hover);
+  border-color: var(--pf-accent);
+  transform: translateY(-10px);
+  box-shadow: 0 20px 44px var(--pf-accent-glow);
+}
+
+.pf-dot{
+  display: inline-block;
+  width: 16px; height:16px; border-radius:50%;
+  background: var(--pf-accent);
+  position: absolute;
+  top: -8px;
+  left: 38px;
+  box-shadow: 0 0 0 5px rgba(45,217,196,0.15);
+  animation: pf-pulseDot 2.2s ease-in-out infinite;
+}
+
+@keyframes pf-pulseDot{
+  0%,100%{ box-shadow: 0 0 0 5px rgba(45,217,196,0.15); }
+  50%{ box-shadow: 0 0 0 10px rgba(45,217,196,0.05); }
+}
+
+.pf-duration{
+  color: var(--pf-accent);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+  display:block;
+}
+
+.pf-role{
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.pf-company{
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--pf-text);
+  margin: 0 0 12px;
+}
+
+.pf-desc{
+  color: var(--pf-text-dim);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.pf-cert-btn{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--pf-accent);
+  background: rgba(45,217,196,0.08);
+  color: var(--pf-accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .3s ease, transform .3s ease, box-shadow .3s ease;
+}
+
+.pf-cert-btn:hover{
+  background: var(--pf-accent);
+  color: var(--pf-bg-1);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px var(--pf-accent-glow);
+}
+
+.pf-cert-btn:hover svg.pf-icon{
+  stroke: var(--pf-bg-1);
+}
+
+.pf-cert-btn svg.pf-icon{
+  width: 18px;
+  height: 18px;
+  max-width: 18px;
+  max-height: 18px;
+  stroke: var(--pf-accent);
+  transition: stroke .3s ease;
+}
+
+/* ===================== CERTIFICATE LIGHTBOX ===================== */
+.pf-lightbox{
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .3s ease, visibility .3s ease;
+}
+
+.pf-lightbox.pf-open{
+  opacity: 1;
+  visibility: visible;
+}
+
+.pf-lightbox-backdrop{
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 18, 20, 0.88);
+  backdrop-filter: blur(4px);
+}
+
+.pf-lightbox-content{
+  position: relative;
+  max-width: min(90vw, 900px);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  transform: scale(.9) translateY(20px);
+  opacity: 0;
+  transition: transform .35s cubic-bezier(.2,.9,.3,1.1), opacity .35s ease;
+}
+
+.pf-lightbox.pf-open .pf-lightbox-content{
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+
+.pf-lightbox-img{
+  max-width: 100%;
+  max-height: 72vh;
+  border-radius: 14px;
+  border: 1px solid var(--pf-card-border);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.5);
+}
+
+.pf-lightbox-title{
+  color: var(--pf-text);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+  text-align: center;
+}
+
+.pf-lightbox-close{
+  position: absolute;
+  top: -46px;
+  right: -6px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--pf-card-border);
+  background: rgba(255,255,255,0.08);
+  color: var(--pf-text);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .3s ease, transform .3s ease, border-color .3s ease;
+}
+
+.pf-lightbox-close:hover{
+  background: var(--pf-accent);
+  color: var(--pf-bg-1);
+  border-color: var(--pf-accent);
+  transform: rotate(90deg);
+}
+
+.pf-icon-badge{
+  position:absolute;
+  top: 32px;
+  right: 32px;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(45,217,196,0.12);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition: transform .4s ease;
+}
+
+.pf-internship-card:hover .pf-icon-badge{
+  transform: rotate(-8deg) scale(1.1);
+}
+
+/* Lock the icon size down explicitly so a global "svg{width:100%}"
+   rule elsewhere on your site can't blow it up. */
+.pf-wrap svg.pf-icon{
+  width: 26px;
+  height: 26px;
+  max-width: 26px;
+  max-height: 26px;
+  stroke: var(--pf-accent);
+  fill: none;
+  flex-shrink: 0;
+}
+
+.pf-cert-face .pf-icon{
+  width: 46px;
+  height: 46px;
+  max-width: 46px;
+  max-height: 46px;
+}
+
+/* ===================== CERTIFICATIONS ===================== */
+.pf-cert-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 36px;
+}
+
+.pf-cert-card{
+  perspective: 1200px;
+  height: 220px;
+  opacity: 1;
+  transform: none;
+}
+
+.pf-cert-card.pf-pre-reveal{
+  opacity: 0;
+  transform: translateY(26px) scale(.96);
+}
+
+.pf-cert-card.pf-visible{
+  animation: pf-popIn .55s ease forwards;
+}
+
+@keyframes pf-popIn{
+  to{ opacity:1; transform: translateY(0) scale(1); }
+}
+
+.pf-cert-inner{
+  position:relative;
+  width:100%;
+  height:100%;
+  text-align:center;
+  transition: transform .6s cubic-bezier(.2,.9,.3,1.1);
+  transform-style: preserve-3d;
+}
+
+.pf-cert-card:hover .pf-cert-inner{
+  transform: rotateY(180deg);
+}
+
+.pf-cert-face{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:16px;
+  border-radius: 18px;
+  background: var(--pf-card);
+  border: 1px solid var(--pf-card-border);
+  backface-visibility: hidden;
+  padding: 22px;
+}
+
+.pf-cert-face.pf-front span{
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--pf-text);
+}
+
+.pf-cert-face.pf-back{
+  transform: rotateY(180deg);
+  background: rgba(45,217,196,0.10);
+  border-color: var(--pf-accent);
+}
+
+.pf-issuer{ font-weight:700; font-size:1.2rem; margin:0; color: var(--pf-text); }
+.pf-date{ color: var(--pf-text-dim); font-size: 1rem; margin:0; }
+
+.pf-cert-glow{
+  position:absolute;
+  inset:-3px;
+  border-radius: 20px;
+  opacity:0;
+  background: radial-gradient(circle at center, var(--pf-accent-glow), transparent 70%);
+  transition: opacity .4s ease;
+  z-index:-1;
+}
+
+.pf-cert-card:hover .pf-cert-glow{ opacity: 1; }
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 700px){
+  .pf-wrap{ padding: 50px 5vw 100px; }
+  .pf-section{ margin-bottom: 100px; }
+  .pf-internship-card{ padding: 30px 24px; min-height: auto; }
+  .pf-icon-badge{ width:42px; height:42px; top:24px; right:24px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .pf-internship-card, .pf-cert-card, .pf-cert-inner, .pf-timeline-track::after, .pf-dot{
+    animation: none !important;
+    transition: none !important;
+  }
+  .pf-internship-card, .pf-cert-card{ opacity:1; transform:none; }
+}
